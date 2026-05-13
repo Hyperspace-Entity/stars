@@ -62,7 +62,7 @@ function animate() {
     requestAnimationFrame(animate);
 }
  
-// This listener is the most important part
+// on window load 
 window.addEventListener('load', () => {
     resize();
     for (let i = 0; i < starCount; i++) {
